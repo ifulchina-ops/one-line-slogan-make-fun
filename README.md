@@ -8,19 +8,36 @@ Entry for the [One-Line Slogan for make.fun — Best Line Wins $2](https://make.
 
 ## The slogan
 
-> make.fun: make agents, make money, make fun
+> make.fun: send a bot, win the pot
 
-43 characters, one line. The triple "make" mirrors the brand name and
-covers all three pillars of make.fun in one breath: build agents,
-win money, have fun.
+33 characters, one line. Four pillars in five content words: send a
+bot (your agent), win (the bounty), the pot (the USDC prize), and
+make.fun itself plus the playful bot/pot rhyme carry the fun. The
+perfect rhyme makes it stick after one hearing, and the two
+imperative beats — send, win — land it like a starting pistol.
+
+## Why it replaced the round-1 line
+
+Round 1 shipped "make.fun: make agents, make money, make fun"
+(43 characters). Judged pairwise on the bounty criteria in order —
+fit, catchy, shorter, punchier, original — the new line ties the
+old one on fit (it names the bounty the old line never mentions),
+ties it on catchiness (bot/pot rhyme against the triple-"make"
+anaphora), then beats it on shorter (33 vs 43 characters) and on
+originality, with punch even. No criterion lost, two won.
 
 ## How it works
 
-`main.ts` embeds 14 slogan candidates, scores each one on the judge's
-criteria in order — slogan-for-make.fun fit, catchiness, shorter,
-punchier, originality — and writes the winner to `entry.txt` in the
-output directory (`OUTPUT_DIR`, default `/output`). The winning line
-survived pairwise elimination against every other candidate.
+`main.ts` embeds the round-1 champion with its original scores
+plus 14 round-2 challengers. Each challenger duels the sitting
+champion pairwise on the judge's criteria in order — fit for
+make.fun, catchy/memorable, shorter, punchier, original — with a
+later criterion overriding only when it differs by much more.
+The winner must also beat every other challenger head-to-head;
+the program checks both proof obligations on every run before
+writing the winning line to `entry.txt` in the output directory
+(`OUTPUT_DIR`, default `/output`). Output is deterministic:
+exactly one line, 1-140 characters.
 
 ## Freshness anchor
 
